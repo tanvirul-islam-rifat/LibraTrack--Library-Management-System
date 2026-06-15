@@ -2,7 +2,6 @@
 
 A command-line library management system built in Python using Object-Oriented Programming. Supports two book types — Physical Books and EBooks — with full member registration, borrowing and returning workflows, overdue tracking, and persistent data storage across sessions.
 
-Built as a course project for **CSE111 – Programming Language II** at BRAC University.
 
 ---
 
@@ -44,7 +43,7 @@ Library           — aggregates Books and Members; manages all operations
 
 ```bash
 # Clone the repository
-git clone https://github.com/YourGitHubUsername/libratrack-library-management.git
+git clone https://github.com/tanvirul-islam-rifat/LibraTrack--Library-Management-System.git
 cd libratrack-library-management
 
 # Run the application (Python 3 required, no external libraries needed)
@@ -125,5 +124,5 @@ libratrack-library-management/
 
 **Md. Tanvirul Islam Rifat**
 
-- **GitHub:** [@YourGitHubUsername](https://github.com/YourGitHubUsername)
-- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/YourLinkedInProfile)
+* **GitHub:** [@tanvirul-islam-rifat](https://github.com/tanvirul-islam-rifat)
+* **LinkedIn:** [Tanvirul Islam Rifat](https://www.linkedin.com/in/tanvirul-islam-rifat)
