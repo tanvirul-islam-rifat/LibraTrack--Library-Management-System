@@ -502,7 +502,7 @@ def main():
                     print(f"{b.get_isbn():<15}{b.get_title():<30}{b.get_author():<20}"
                           f"{b.get_book_type():<10}{avail}")
 
-        # ── Register Member ──
+        # ── Register Member ─-
         elif choice == "6":
             print("\n-- Register New Member --")
             name = input("Full Name : ").strip()
@@ -580,6 +580,6 @@ def main():
         else:
             print("Invalid choice. Please try again.")
 
-
+ 
 if __name__ == "__main__":
     main()

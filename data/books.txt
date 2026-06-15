@@ -1,0 +1,7 @@
+Physical,Fire & Blood,0,0,1,1,150G,
+Physical,978-0060935467,To Kill a Mockingbird,Harper Lee,25,24,165j,
+Physical,978-0141393049,1984,George Orwell,18,18,846T,
+Physical,978-0743273565,The Great Gatsby,F. Scott Fitzgerald,12,12,356U,
+EBook,978-1667209630,Pride and Prejudice,Jane Austen,50,50,12.0,https://books.pride/jane
+EBook,978-0060850524,Brave New World,Aldous Huxley,62,61,23.0,https://books.brave.new/aldous
+Physical,978-0486296340,Little womn,Louisa May Alcott,7,7,707K,
