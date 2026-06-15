@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated data files (folder tracked, records are not)
+data/books.txt
+data/members.txt
+data/borrows.txt
+
+# OS files
+.DS_Store
